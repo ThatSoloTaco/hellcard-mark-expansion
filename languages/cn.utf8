@@ -1,0 +1,96 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "印記"
+keyword_mark_desc = "對怪物施加一個減益效果。透過在已被標記的怪物上疊加印記，可以累積減益效果。"
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "奧術印記"
+keyword_arcane_mark_desc = "擊殺時，每有5個印記，獲得1點法力。一次只能標記1個怪物。"
+
+keyword_wounding_mark_title = "創傷印記"
+keyword_wounding_mark_desc = "所有對被標記怪物的攻擊造成+1傷害。一次只能標記1個怪物。"
+
+keyword_bleeding_mark_title = "流血印記"
+keyword_bleeding_mark_desc = "在你的回合結束時造成X點傷害，其中X為印記數量。每次使用失去1個印記。一次只能標記1個怪物。"
+
+keyword_executioners_mark_title = "處決者印記"
+keyword_executioners_mark_desc = "當敵人受到傷害時，有機率直接將其擊殺。額外印記會提高機率。一次只能標記1個怪物。"
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "橡皮圖章"
+stamp_desc =  "當一個被標記的敵人死亡時，生成一個相同數量的圖章。添加1個圖章。"
+
+##### INFLUENCES MODIFIED #####
+mark_name = "創傷印記"
+mark_desc = "所有對被標記怪物的攻擊造成+1傷害。一次只能標記1個怪物。"
+
+##### INFLUENCES #####
+arcane_mark_name = "奧術印記"
+arcane_mark_desc = "擊殺時，每有5個印記，獲得1點法力。一次只能標記1個怪物。"
+
+arcane_stamp_name = "奧術印記"
+arcane_stamp_desc = "將此數值加入該玩家下一個施加的奧術標記中。於玩家回合結束時失去 1 個印記。玩家同時只能持有 1 個印記。"
+
+bleeding_mark_name = "流血標記"
+bleeding_mark_desc = "在你的回合結束時造成 X 點傷害，其中 X 為標記數量。每次觸發會失去 1 個標記。同一時間只能標記 1 個怪物。"
+
+bleeding_stamp_name = "流血印記"
+bleeding_stamp_desc = "將此數值加入該玩家下一個施加的流血標記中。於玩家回合結束時失去 1 個印記。玩家同時只能持有 1 個印記。"
+
+executioners_mark_name = "處決者印記"
+executioners_mark_desc = "當敵人受到傷害時，有機率直接將其擊殺。額外印記會提高機率。一次只能標記1個怪物。"
+
+executioners_stamp_name = "處決者圖章"
+executioners_stamp_desc = "將此數值添加到該玩家放置的下一個處決者印記中。在玩家回合結束時失去1個圖章。玩家一次只能持有1個圖章。"
+
+wounding_mark_name = "創傷印記"
+wounding_mark_desc = "所有對被標記怪物的攻擊造成+1傷害。一次只能標記1個怪物。"
+
+wounding_stamp_name = "創傷圖章"
+wounding_stamp_desc = "將此數值添加到該玩家放置的下一個創傷印記中。在玩家回合結束時失去1個圖章。玩家一次只能持有1個圖章。"
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "偽造工具"
+car_023_rog_desc  = "在你的回合開始時，給一個擁有\^debf56創傷印記\^^的怪物添加2個\^debf56印記\^^，或者隨機給一個怪物添加2個\^debf56創傷印記\^^。 \^debf56消耗\^^。"
+
+car_040_rog_title = "致命輪盤"
+car_040_rog_desc  = "在回合結束時，如果沒有怪物擁有\^debf56創傷印記\^^，則隨機給一個怪物添加2個\^debf56創傷印記\^^。 \^debf56消耗\^^。"
+
+car_053_rog_title = "標記牌組" 
+car_053_rog_desc  = "使\^debf56印記\^^層數翻倍，或者如果沒有印記則添加\7個\^debf56創傷印記\^^。"
+
+car_056_rog_title = "顏料氣球" 
+car_056_rog_desc  = "添加\7個\^debf56印記\^^。如果另一隻怪物已經被\^debf56標記\^^，則改為施加\8個\^debf56創傷印記\^^。"
+
+car_054_rog_title = "加重骰子"
+car_054_rog_desc  = "隨機給一隻怪物添加\5個\^debf56創傷印記\^^。"
+
+car_027_rog_title = "死亡印記"
+car_027_rog_desc  = "添加\5個\^debf56印記\^^。如果沒有\^debf56印記\^^，則施加\^debf56創傷印記\^^。"
+
+car_102_war_title = "孤立目標"
+car_102_war_desc  = "對近距離範圍內的隨機怪物施加\^debf56處決者印記\^^。"
+
+car_103_war_title = "輕擊"
+car_103_war_desc  = "施加\^debf56處決者印記\^^。如果怪物在近距離範圍內，額外添加\5個\^debf56印記\^^。"
+
+car_054_war_title = "厄運"
+car_054_war_desc  = "施加\^debf56處決者印記\^^。如果有怪物已經被\^debf56標記\^^，則對其造成\1點傷害。"
+
+car_109_tkr_title = "絆線陷阱"
+car_109_tkr_desc = "\sJ\^debf56陷阱\^^。在你的回合開始時，如果沒有怪物有\^debf56流血印記\^^，則在本區域隨機一隻怪物身上添加\1個\^debf56流血印記\^^。"
+
+car_112_tkr_title = "顏料陷阱"
+car_112_tkr_desc = "\sJ\^debf56陷阱\^^。在你的回合開始時，如果沒有怪物有\^debf56流血印記\^^，則在本區域隨機一隻怪物身上添加\1個\^debf56流血印記\^^。使用\7個\sB螺絲將其\^debf56暈眩\^^。"
+
+car_114_tkr_title = "經典陷阱"
+car_114_tkr_desc = "\sJ\^debf56陷阱\^^。在你的回合開始時，如果沒有怪物有\^debf56流血印記\^^，則在本區域隨機一隻怪物身上添加\1個\^debf56流血印記\^^。當任意怪物進入該區域時，使用\7個\sB螺絲將其\^debf56暈眩\^^並造成\1點傷害。"
+
+car_105_mag_title = "魔法記號筆"
+car_105_mag_desc  = "給已\^debf56標記\^^的怪物添加\5個\^debf56印記\^^，如果沒有怪物被\^debf56標記\^^，則隨機施加\5個\^debf56奧術印記\^^。"
+
+car_065_mag_title = "釘子"
+car_065_mag_desc = "\^debf56標記\^^力量最高的怪物。如果沒有怪物被\^debf56標記\^^，則施加\^debf56奧術印記\^^。"
+
+car_063_mag_title = "厄運烙印"
+car_063_mag_desc = "加 5 個 \^debf56 標記\^^。如果沒有怪物被 \^debf56\^^ 標記，則應用 \^debf56 奧術印記\^^。"
+

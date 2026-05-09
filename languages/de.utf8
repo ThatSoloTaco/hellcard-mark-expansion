@@ -1,0 +1,95 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Markierungen"
+keyword_mark_desc = "Wendet einen Debuff auf ein Monster an. Der Debuff kann gestapelt werden, indem man weitere Markierungen auf ein bereits markiertes Monster spielt."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Arkane Markierung"
+keyword_arcane_mark_desc = "Beim Tod erhältst du 1 Mana für je 5 Markierungen. Es kann immer nur 1 Monster markiert sein."
+
+keyword_wounding_mark_title = "Verwundungsmarkierung"
+keyword_wounding_mark_desc = "Alle Angriffe auf das markierte Monster verursachen +1 Schaden. Es kann immer nur 1 Monster markiert sein."
+
+keyword_bleeding_mark_title = "Blutungsmarkierung"
+keyword_bleeding_mark_desc = "Fügt am Ende deines Zuges X Schaden zu. X entspricht der Anzahl der Markierungen. Verliert bei jeder Anwendung 1 Markierung. Es kann immer nur 1 Monster markiert sein."
+
+keyword_executioners_mark_title = "Henker-Markierungen"
+keyword_executioners_mark_desc = "Chance, den Gegner jederzeit zu töten, wenn er mit dieser Markierung Schaden erleidet. Die Chance steigt mit zusätzlichen Markierungen. Es kann immer nur 1 Monster markiert sein."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Stempel"
+stamp_desc = "Wenn ein markierter Feind stirbt, erschaffe einen Stempel mit der gleichen Anzahl. Füge 1 Stempel hinzu."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Verwundungsmarkierung"
+mark_desc = "Alle Angriffe auf das markierte Monster verursachen +1 Schaden. Es kann immer nur 1 Monster markiert sein."
+
+##### INFLUENCES #####
+arcane_mark_name = "Arkane Markierung"
+arcane_mark_desc = "Beim Tod erhältst du 1 Mana für je 5 Markierungen. Es kann immer nur 1 Monster markiert sein."
+
+arcane_stamp_name = "Arkanes Siegel"
+arcane_stamp_desc = "Fügt diesen Wert dem nächsten von diesem Spieler gesetzten Arkanen Mal hinzu. Verliere am Ende des Spielerzugs 1 Siegel. Ein Spieler kann nur 1 Siegel gleichzeitig halten."
+
+bleeding_mark_name = "Blutendes Mal"
+bleeding_mark_desc = "Fügt am Ende deines Zugs X Schaden zu, wobei X der Anzahl der Male entspricht. Verliert bei jeder Anwendung 1 Mal. Es kann immer nur 1 Monster markiert sein."
+
+bleeding_stamp_name = "Blutendes Siegel"
+bleeding_stamp_desc = "Fügt diesen Wert dem nächsten von diesem Spieler gesetzten Blutenden Mal hinzu. Verliere am Ende des Spielerzugs 1 Siegel. Ein Spieler kann nur 1 Siegel gleichzeitig halten."
+
+executioners_mark_name = "Henker-Markierung"
+executioners_mark_desc = "Chance, den Gegner jederzeit zu töten, wenn er mit dieser Markierung Schaden erleidet. Die Chance steigt mit zusätzlichen Markierungen. Es kann immer nur 1 Monster markiert sein."
+
+executioners_stamp_name = "Henker-Stempel"
+executioners_stamp_desc = "Fügt diesen Wert zur nächsten Henker-Markierung hinzu, die dieser Spieler setzt. Verliert am Ende des Spielerzugs 1 Stempel. Ein Spieler kann nur 1 Stempel gleichzeitig halten."
+
+wounding_mark_name = "Verwundungsmarkierung"
+wounding_mark_desc = "Alle Angriffe auf das markierte Monster verursachen +1 Schaden. Es kann immer nur 1 Monster markiert sein."
+
+wounding_stamp_name = "Verwundungsstempel"
+wounding_stamp_desc = "Fügt diesen Wert zur nächsten Verwundungsmarkierung hinzu, die dieser Spieler setzt. Verliert am Ende des Spielerzugs 1 Stempel. Ein Spieler kann nur 1 Stempel gleichzeitig halten."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Fälscher-Set"
+car_023_rog_desc  = "Zu Beginn deines Zuges füge einem Monster mit \^debf56Verwundungsmarkierungen\^^ 2 \^debf56marks\^^ hinzu oder wende 2 \^debf56Verwundungsmarkierungen\^^ auf ein zufälliges Monster an. \^debf56Erschöpfen\^^."
+
+car_040_rog_title = "Tödliches Roulette"
+car_040_rog_desc  = "Am Ende des Zuges, falls kein Monster \^debf56Verwundungsmarkierungen\^^ hat, füge einem zufälligen Monster 2 \^debf56Verwundungsmarkierungen\^^ hinzu. \^debf56Erschöpfen\^^."
+
+car_053_rog_title = "Markiertes Deck" 
+car_053_rog_desc  = "Verdopple den \^debf56mark\^^-Stapel oder füge \7 \^debf56Verwundungsmarkierungen\^^ hinzu, falls keine vorhanden sind."
+
+car_056_rog_title = "Farbballon" 
+car_056_rog_desc  = "Füge \7 \^debf56marks\^^ hinzu. Wende stattdessen \8 \^debf56Verwundungsmarkierungen\^^ an, wenn bereits ein anderes Monster \^debf56markiert\^^ ist."
+
+car_054_rog_title = "Geladener Würfel"
+car_054_rog_desc  = "Fügt einem zufälligen Monster \5 \^debf56Verwundungsmarkierungen\^^ hinzu."
+
+car_027_rog_title = "Todesmarke"
+car_027_rog_desc  = "Fügt \5 \^debf56marks\^^ hinzu. Wende eine \^debf56Verwundungsmarkierung\^^ an, falls keine \^debf56marks\^^ vorhanden sind."
+
+car_102_war_title = "Hervorheben"
+car_102_war_desc  = "Wendet eine \^debf56Henker-Markierung\^^ auf ein zufälliges Monster in Nahreichweite an."
+
+car_103_war_title = "Antippen"
+car_103_war_desc  = "Wendet eine \^debf56Henker-Markierung\^^ an. Falls das Monster in Nahreichweite ist, füge \5 weitere \^debf56marks\^^ hinzu."
+
+car_054_war_title = "Verdammnis"
+car_054_war_desc  = "Wendet eine \^debf56Henker-Markierung\^^ an. Falls bereits ein Monster \^debf56markiert\^^ ist, füge ihm \1 Schaden zu."
+
+car_109_tkr_title = "Stolperdraht-Falle"
+car_109_tkr_desc = "\sJ\^debf56Falle\^^. Zu Beginn deines Zuges, falls kein Monster eine \^debf56Blutungsmarkierung\^^ hat, füge einem zufälligen Monster in diesem Abschnitt \1 \^debf56Blutungsmarkierung(en)\^^ hinzu."
+
+car_112_tkr_title = "Farb-Falle"
+car_112_tkr_desc = "\sJ\^debf56Falle\^^. Zu Beginn deines Zuges, falls kein Monster eine \^debf56Blutungsmarkierung\^^ hat, füge einem zufälligen Monster in diesem Abschnitt \1 \^debf56Blutungsmarkierung(en)\^^ hinzu. Benutze \7 \sBSchrauben, um es zu \^debf56betäuben\^^."
+
+car_114_tkr_title = "Klassische Falle"
+car_114_tkr_desc = "\sJ\^debf56Falle\^^. Zu Beginn deines Zuges, falls kein Monster eine \^debf56Blutungsmarkierung\^^ hat, füge einem zufälligen Monster in diesem Abschnitt \1 \^debf56Blutungsmarkierung(en)\^^ hinzu. Wenn ein Monster diesen Abschnitt betritt, benutze \7 \sBSchrauben, um es zu \^debf56betäuben\^^ und füge ihm \1 Schaden zu."
+
+car_105_mag_title = "Magischer Marker"
+car_105_mag_desc  = "Fügt \5 \^debf56marks\^^ zu einem bereits \^debf56markierten\^^ Monster hinzu oder wendet \5 \^debf56Arkane Markierungen\^^ auf ein zufälliges Monster an, falls keines \^debf56markiert\^^ ist."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Markiere\^^ das Monster mit der höchsten Stärke. Wende eine \^debf56Arkane Markierung\^^ an, falls kein Monster \^debf56markiert\^^ ist."
+
+car_063_mag_title = "Zeichen des Untergangs"
+car_063_mag_desc = "Fügt 5 \^debf56marks\^^ hinzu. Wendet eine \^debf56Arkane Markierung\^^ an, falls kein Monster \^debf56markiert\^^ ist."

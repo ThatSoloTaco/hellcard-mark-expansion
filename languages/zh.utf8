@@ -1,0 +1,95 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "印记"
+keyword_mark_desc = "对怪物施加一个减益效果。通过在已被标记的怪物上叠加印记，可以叠加减益效果。"
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "奥术印记"
+keyword_arcane_mark_desc = "击杀时，每有5个印记，获得1点法力。一次只能标记1个怪物。"
+
+keyword_wounding_mark_title = "创伤印记"
+keyword_wounding_mark_desc = "所有对被标记怪物的攻击造成+1伤害。一次只能标记1个怪物。"
+
+keyword_bleeding_mark_title = "流血印记"
+keyword_bleeding_mark_desc = "在你的回合结束时造成X点伤害，其中X为印记数量。每次使用失去1个印记。一次只能标记1个怪物。"
+
+keyword_executioners_mark_title = "处决者印记"
+keyword_executioners_mark_desc = "当敌人受到伤害时，有几率直接将其击杀。额外印记会提高几率。一次只能标记1个怪物。"
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "橡皮图章"
+stamp_desc =  "当一个被标记的敌人死亡时，生成一个相同数量的图章。添加1个图章。"
+
+##### INFLUENCES MODIFIED #####
+mark_name = "创伤印记"
+mark_desc = "所有对被标记怪物的攻击造成+1伤害。一次只能标记1个怪物。"
+
+##### INFLUENCES #####
+arcane_mark_name = "奥术印记"
+arcane_mark_desc = "击杀时，每有5个印记，获得1点法力。一次只能标记1个怪物。"
+
+arcane_stamp_name = "奥术印章"
+arcane_stamp_desc = "将此数量添加到该玩家下一次放置的奥术标记上。在玩家回合结束时失去1个印章。玩家一次只能持有1个印章。"
+
+bleeding_mark_name = "流血标记"
+bleeding_mark_desc = "在你的回合结束时造成 X 点伤害，其中 X 是标记的数量。每次使用会失去1个标记。一次只能标记1个怪物。"
+
+bleeding_stamp_name = "流血印章"
+bleeding_stamp_desc = "将此数量添加到该玩家下一次放置的流血标记上。在玩家回合结束时失去1个印章。玩家一次只能持有1个印章。"
+
+executioners_mark_name = "处决者印记"
+executioners_mark_desc = "当敌人受到伤害时，有几率直接将其击杀。额外印记会提高几率。一次只能标记1个怪物。"
+
+executioners_stamp_name = "处决者图章"
+executioners_stamp_desc = "将此数值添加到该玩家放置的下一个处决者印记中。在玩家回合结束时失去1个图章。玩家一次只能持有1个图章。"
+
+wounding_mark_name = "创伤印记"
+wounding_mark_desc = "所有对被标记怪物的攻击造成+1伤害。一次只能标记1个怪物。"
+
+wounding_stamp_name = "创伤图章"
+wounding_stamp_desc = "将此数值添加到该玩家放置的下一个创伤印记中。在玩家回合结束时失去1个图章。玩家一次只能持有1个图章。"
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "伪造工具"
+car_023_rog_desc  = "在你的回合开始时，给一个拥有\^debf56创伤印记\^^的怪物添加2个\^debf56印记\^^，或者随机给一个怪物添加2个\^debf56创伤印记\^^。 \^debf56消耗\^^。"
+
+car_040_rog_title = "致命轮盘"
+car_040_rog_desc  = "在回合结束时，如果没有怪物拥有\^debf56创伤印记\^^，则随机给一个怪物添加2个\^debf56创伤印记\^^。 \^debf56消耗\^^。"
+
+car_053_rog_title = "标记牌组" 
+car_053_rog_desc  = "使\^debf56印记\^^层数翻倍，或者如果没有印记则添加\7个\^debf56创伤印记\^^。"
+
+car_056_rog_title = "颜料气球" 
+car_056_rog_desc  = "添加\7个\^debf56印记\^^。如果另一只怪物已经被\^debf56标记\^^，则改为施加\8个\^debf56创伤印记\^^。"
+
+car_054_rog_title = "加重骰子"
+car_054_rog_desc  = "随机给一只怪物添加\5个\^debf56创伤印记\^^。"
+
+car_027_rog_title = "死亡印记"
+car_027_rog_desc  = "添加\5个\^debf56印记\^^。如果没有\^debf56印记\^^，则施加\^debf56创伤印记\^^。"
+
+car_102_war_title = "孤立目标"
+car_102_war_desc  = "对近距离范围内的一个随机怪物施加\^debf56处决者印记\^^。"
+
+car_103_war_title = "轻击"
+car_103_war_desc  = "施加\^debf56处决者印记\^^。如果怪物在近距离范围内，额外添加\5个\^debf56印记\^^。"
+
+car_054_war_title = "厄运"
+car_054_war_desc  = "施加\^debf56处决者印记\^^。如果有怪物已经被\^debf56标记\^^，则对其造成\1点伤害。"
+
+car_109_tkr_title = "绊线陷阱"
+car_109_tkr_desc = "\sJ\^debf56陷阱\^^。在你的回合开始时，如果没有怪物有\^debf56流血印记\^^，则在本区域随机一只怪物身上添加\1个\^debf56流血印记\^^。"
+
+car_112_tkr_title = "颜料陷阱"
+car_112_tkr_desc = "\sJ\^debf56陷阱\^^。在你的回合开始时，如果没有怪物有\^debf56流血印记\^^，则在本区域随机一只怪物身上添加\1个\^debf56流血印记\^^。使用\7个\sB螺丝 来将其\^debf56眩晕\^^。"
+
+car_114_tkr_title = "经典陷阱"
+car_114_tkr_desc = "\sJ\^debf56陷阱\^^。在你的回合开始时，如果没有怪物有\^debf56流血印记\^^，则在本区域随机一只怪物身上添加\1个\^debf56流血印记\^^。当任意怪物进入该区域时，使用\7个\sB螺丝将其\^debf56眩晕\^^并造成\1点伤害。"
+
+car_105_mag_title = "魔法记号笔"
+car_105_mag_desc  = "给已\^debf56标记\^^的怪物添加\5个\^debf56印记\^^，如果没有怪物被\^debf56标记\^^，则随机施加\5个\^debf56奥术印记\^^。"
+
+car_065_mag_title = "钉子"
+car_065_mag_desc = "\^debf56标记\^^力量最高的怪物。如果没有怪物被\^debf56标记\^^，则施加\^debf56奥术印记\^^。"
+
+car_063_mag_title = "厄运烙印"
+car_063_mag_desc = "添加5个\^debf56印记\^^。如果没有怪物被\^debf56标记\^^，则施加\^debf56奥术印记\^^。"

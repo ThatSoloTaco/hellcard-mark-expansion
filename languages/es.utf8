@@ -1,0 +1,95 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Marcas"
+keyword_mark_desc = "Aplica un debuff a un monstruo. El debuff puede acumularse al colocar marcas sobre un monstruo ya marcado."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Marca Arcana"
+keyword_arcane_mark_desc = "Al morir, gana 1 de maná por cada 5 marcas. Solo se puede marcar a un monstruo a la vez."
+
+keyword_wounding_mark_title = "Marca Herida"
+keyword_wounding_mark_desc = "Todos los ataques al monstruo marcado infligen +1 de daño. Solo se puede marcar a un monstruo a la vez."
+
+keyword_bleeding_mark_title = "Marca Sangrante"
+keyword_bleeding_mark_desc = "Inflige X de daño al final de tu turno, donde X es el número de marcas. Pierde 1 marca cada vez que se usa. Solo se puede marcar a un monstruo a la vez."
+
+keyword_executioners_mark_title = "Marcas del Verdugo"
+keyword_executioners_mark_desc = "Posibilidad de matar al enemigo cada vez que recibe daño con esta marca. La probabilidad aumenta con marcas adicionales. Solo se puede marcar a un monstruo a la vez."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Sello de Goma"
+stamp_desc = "Cuando un enemigo marcado muere, crea un sello con la misma cantidad. Añade 1 sello."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Marca Herida"
+mark_desc = "Todos los ataques al monstruo marcado infligen +1 de daño. Solo se puede marcar a un monstruo a la vez."
+
+##### INFLUENCES #####
+arcane_mark_name = "Marca Arcana"
+arcane_mark_desc = "Al morir, gana 1 de maná por cada 5 marcas. Solo se puede marcar a un monstruo a la vez."
+
+arcane_stamp_name = "Sello Arcano"
+arcane_stamp_desc = "Agrega esta cantidad a la siguiente Marca Arcana colocada por este jugador. Pierde 1 sello al final del turno del jugador. El jugador solo puede tener 1 sello a la vez."
+
+bleeding_mark_name = "Marca Sangrante"
+bleeding_mark_desc = "Inflige X de daño al final de tu turno, donde X es el número de marcas. Pierde 1 marca con cada uso. Solo 1 monstruo puede estar marcado a la vez."
+
+bleeding_stamp_name = "Sello Sangrante"
+bleeding_stamp_desc = "Agrega esta cantidad a la siguiente Marca Sangrante colocada por este jugador. Pierde 1 sello al final del turno del jugador. El jugador solo puede tener 1 sello a la vez."
+
+executioners_mark_name = "Marca del Verdugo"
+executioners_mark_desc = "Posibilidad de matar al enemigo cada vez que recibe daño con esta marca. La probabilidad aumenta con marcas adicionales. Solo se puede marcar a un monstruo a la vez."
+
+executioners_stamp_name = "Sello del Verdugo"
+executioners_stamp_desc = "Añade esta cantidad a la siguiente Marca del Verdugo colocada por este jugador. Pierde 1 sello al final del turno del jugador. El jugador solo puede tener 1 sello a la vez."
+
+wounding_mark_name = "Marca Herida"
+wounding_mark_desc = "Todos los ataques al monstruo marcado infligen +1 de daño. Solo se puede marcar a un monstruo a la vez."
+
+wounding_stamp_name = "Sello Herida"
+wounding_stamp_desc = "Añade esta cantidad a la siguiente Marca Herida colocada por este jugador. Pierde 1 sello al final del turno del jugador. El jugador solo puede tener 1 sello a la vez."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Kit de Falsificación"
+car_023_rog_desc  = "Al inicio de tu turno, añade 2 \^debf56marcas\^^ a un monstruo con \^debf56marcas heridas\^^ o aplica 2 \^debf56marcas heridas\^^ a un monstruo aleatorio. \^debf56Agotar\^^."
+
+car_040_rog_title = "Ruleta Mortal"
+car_040_rog_desc  = "Al final del turno, si no hay ningún monstruo con \^debf56marcas heridas\^^, añade 2 \^debf56marcas heridas\^^ a un monstruo aleatorio. \^debf56Agotar\^^."
+
+car_053_rog_title = "Mazo Marcado"
+car_053_rog_desc  = "Duplica la pila de \^debf56marcas\^^ o añade \7 \^debf56marcas heridas\^^ si no hay ninguna."
+
+car_056_rog_title = "Globo de Pintura"
+car_056_rog_desc  = "Añade \7 \^debf56marcas\^^. Aplica \8 \^debf56marcas heridas\^^ en su lugar si otro monstruo ya estaba \^debf56marcado\^^."
+
+car_054_rog_title = "Dado Cargado"
+car_054_rog_desc  = "Añade \5 \^debf56marcas heridas\^^ a un monstruo aleatorio."
+
+car_027_rog_title = "Marca de Muerte"
+car_027_rog_desc  = "Añade \5 \^debf56marcas\^^. Aplica \^debf56marca herida\^^ si no hay \^debf56marcas\^^."
+
+car_102_war_title = "Seleccionar Objetivo"
+car_102_war_desc  = "Aplica \^debf56marca del verdugo\^^ a un monstruo aleatorio en el rango cercano."
+
+car_103_war_title = "Toque"
+car_103_war_desc  = "Aplica \^debf56marca del verdugo\^^. Si el monstruo está en rango cercano, añade \5 más \^debf56marcas\^^."
+
+car_054_war_title = "Fatalidad"
+car_054_war_desc  = "Aplica \^debf56marca del verdugo\^^. Si algún monstruo ya estaba \^debf56marcado\^^, inflígele \1 de daño."
+
+car_109_tkr_title = "Trampa de Cable"
+car_109_tkr_desc = "\sJ\^debf56Trampa\^^. Al inicio de tu turno, si ningún monstruo tiene \^debf56marca sangrante\^^, añade \1 \^debf56marcas sangrantes\^^ a un monstruo aleatorio en esta sección."
+
+car_112_tkr_title = "Trampa de Pintura"
+car_112_tkr_desc = "\sJ\^debf56Trampa\^^. Al inicio de tu turno, si ningún monstruo tiene \^debf56marca sangrante\^^, añade \1 \^debf56marcas sangrantes\^^ a un monstruo aleatorio en esta sección. Usa \7 \sBTornillo(s) para \^debf56aturdir\^^."
+
+car_114_tkr_title = "Trampa Clásica"
+car_114_tkr_desc = "\sJ\^debf56Trampa\^^. Al inicio de tu turno, si ningún monstruo tiene \^debf56marca sangrante\^^, añade \1 \^debf56marcas sangrantes\^^ a un monstruo aleatorio en esta sección. Cuando cualquier monstruo entra en esta sección, usa \7 \sBTornillo(s) para \^debf56aturdir\^^ y hazle \1 de daño."
+
+car_105_mag_title = "Marcador Mágico"
+car_105_mag_desc  = "Añade \5 \^debf56marcas\^^ a un monstruo ya \^debf56marcado\^^ o aplica \5 \^debf56marca arcana\^^ a un monstruo aleatorio si ninguno está \^debf56marcado\^^."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Marca\^^ a un monstruo con la Fuerza más alta. Aplica \^debf56marca arcana\^^ si ningún monstruo está \^debf56marcado\^^."
+
+car_063_mag_title = "Marca de la Perdición"
+car_063_mag_desc = "Añade 5 \^debf56marcas\^^. Aplica \^debf56marca arcana\^^ si ningún monstruo está \^debf56marcado\^^."

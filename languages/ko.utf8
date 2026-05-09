@@ -1,0 +1,95 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "표식"
+keyword_mark_desc = "몬스터에게 디버프를 적용합니다. 표식이 있는 몬스터에게 표식을 추가하여 디버프를 중첩시킬 수 있습니다."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "비전 표식"
+keyword_arcane_mark_desc = "처치 시, 표식 5개마다 마나를 1 얻습니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+keyword_wounding_mark_title = "상처 표식"
+keyword_wounding_mark_desc = "표식된 몬스터에게 가하는 모든 공격은 +1 피해를 줍니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+keyword_bleeding_mark_title = "출혈 표식"
+keyword_bleeding_mark_desc = "턴 종료 시 X 피해를 줍니다. 여기서 X는 표식의 수입니다. 사용할 때마다 표식을 1 잃습니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+keyword_executioners_mark_title = "집행자의 표식"
+keyword_executioners_mark_desc = "이 표식이 있는 적은 피해를 받을 때마다 즉시 처치될 확률이 있습니다. 표식이 많을수록 확률이 증가합니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "고무 도장"
+stamp_desc =  "표식된 적이 죽을 때, 동일한 수의 도장을 생성합니다. 도장을 1 추가합니다."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "상처 표식"
+mark_desc = "표식된 몬스터에게 가하는 모든 공격은 +1 피해를 줍니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+##### INFLUENCES #####
+arcane_mark_name = "비전 표식"
+arcane_mark_desc = "처치 시, 표식 5개마다 마나를 1 얻습니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+arcane_stamp_name = "비전 도장"
+arcane_stamp_desc = "이 수치를 해당 플레이어가 배치하는 다음 비전 표식에 추가합니다. 플레이어의 턴이 끝날 때 도장 1개를 잃습니다. 플레이어는 동시에 도장 1개만 보유할 수 있습니다."
+
+bleeding_mark_name = "출혈 표식"
+bleeding_mark_desc = "자신의 턴 종료 시 X의 피해를 줍니다. X는 표식의 개수입니다. 사용할 때마다 표식 1개를 잃습니다. 한 번에 한 마리 몬스터만 표식이 적용될 수 있습니다."
+
+bleeding_stamp_name = "출혈 도장"
+bleeding_stamp_desc = "이 수치를 해당 플레이어가 배치하는 다음 출혈 표식에 추가합니다. 플레이어의 턴이 끝날 때 도장 1개를 잃습니다. 플레이어는 동시에 도장 1개만 보유할 수 있습니다."
+
+executioners_mark_name = "집행자의 표식"
+executioners_mark_desc = "이 표식이 있는 적은 피해를 받을 때마다 즉시 처치될 확률이 있습니다. 표식이 많을수록 확률이 증가합니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+executioners_stamp_name = "집행자의 도장"
+executioners_stamp_desc = "플레이어가 다음에 배치하는 집행자의 표식에 이 수치를 더합니다. 턴 종료 시 도장을 1 잃습니다. 플레이어는 한 번에 도장을 1개만 가질 수 있습니다."
+
+wounding_mark_name = "상처 표식"
+wounding_mark_desc = "표식된 몬스터에게 가하는 모든 공격은 +1 피해를 줍니다. 한 번에 하나의 몬스터만 표식될 수 있습니다."
+
+wounding_stamp_name = "상처 도장"
+wounding_stamp_desc = "플레이어가 다음에 배치하는 상처 표식에 이 수치를 더합니다. 턴 종료 시 도장을 1 잃습니다. 플레이어는 한 번에 도장을 1개만 가질 수 있습니다."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "위조 도구"
+car_023_rog_desc  = "턴 시작 시, \^debf56상처 표식\^^이 있는 몬스터에게 \^debf562개 표식\^^을 추가하거나, 무작위 몬스터에게 \^debf562개 상처 표식\^^을 적용합니다. \^debf56소멸\^^."
+
+car_040_rog_title = "치명적 룰렛"
+car_040_rog_desc  = "턴 종료 시, \^debf56상처 표식\^^이 있는 몬스터가 없으면 무작위 몬스터에게 \^debf562개 상처 표식\^^을 추가합니다. \^debf56소멸\^^."
+
+car_053_rog_title = "표식된 카드 뭉치" 
+car_053_rog_desc  = "표식 중첩을 2배로 하거나, 없다면 \7 \^debf56상처 표식\^^을 추가합니다."
+
+car_056_rog_title = "페인트 풍선" 
+car_056_rog_desc  = "\7 \^debf56표식\^^을 추가합니다. 다른 몬스터가 이미 \^debf56표식됨\^^ 상태라면 대신 \8 \^debf56상처 표식\^^을 적용합니다."
+
+car_054_rog_title = "장전된 주사위"
+car_054_rog_desc  = "무작위 몬스터에게 \5 \^debf56상처 표식\^^을 추가합니다."
+
+car_027_rog_title = "죽음의 표식"
+car_027_rog_desc  = "\5 \^debf56표식\^^을 추가합니다. \^debf56표식\^^이 없을 경우 \^debf56상처 표식\^^을 적용합니다."
+
+car_102_war_title = "집중 공격"
+car_102_war_desc  = "근거리의 무작위 몬스터에게 \^debf56집행자의 표식\^^을 적용합니다."
+
+car_103_war_title = "타격"
+car_103_war_desc  = "\^debf56집행자의 표식\^^을 적용합니다. 몬스터가 근거리에 있으면 \5개의 \^debf56표식\^^을 더 추가합니다."
+
+car_054_war_title = "파멸"
+car_054_war_desc  = "\^debf56집행자의 표식\^^을 적용합니다. 이미 \^debf56표식됨\^^ 상태의 몬스터가 있으면 그들에게 \1 피해를 줍니다."
+
+car_109_tkr_title = "철사 함정"
+car_109_tkr_desc = "\sJ\^debf56함정\^^. 턴 시작 시, \^debf56출혈 표식\^^이 없는 경우, 이 구역의 무작위 몬스터에게 \1 \^debf56출혈 표식\^^을 추가합니다."
+
+car_112_tkr_title = "페인트 함정"
+car_112_tkr_desc = "\sJ\^debf56함정\^^. 턴 시작 시, \^debf56출혈 표식\^^이 없는 경우, 이 구역의 무작위 몬스터에게 \1 \^debf56출혈 표식\^^을 추가합니다. \7 \sB스크루를 사용하여 \^debf56기절\^^시킵니다."
+
+car_114_tkr_title = "고전 함정"
+car_114_tkr_desc = "\sJ\^debf56함정\^^. 턴 시작 시, \^debf56출혈 표식\^^이 없는 경우, 이 구역의 무작위 몬스터에게 \1 \^debf56출혈 표식\^^을 추가합니다. 이 구역에 몬스터가 들어오면 \7 \sB스크루를 사용하여 \^debf56기절\^^시키고 \1 피해를 줍니다."
+
+car_105_mag_title = "매직 마커"
+car_105_mag_desc  = "이미 \^debf56표식됨\^^ 상태의 몬스터에게 \5 \^debf56표식\^^을 추가하거나, 없다면 무작위 몬스터에게 \5 \^debf56비전 표식\^^을 적용합니다."
+
+car_065_mag_title = "쿠기"
+car_065_mag_desc = "힘이 가장 높은 몬스터를 \^debf56표식\^^합니다. 표식된 몬스터가 없으면 \^debf56비전 표식\^^을 적용합니다."
+
+car_063_mag_title = "파멸의 낙인"
+car_063_mag_desc = "\5 \^debf56표식\^^을 추가합니다. 표식된 몬스터가 없으면 \^debf56비전 표식\^^을 적용합니다."

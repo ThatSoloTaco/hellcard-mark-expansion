@@ -1,0 +1,95 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Znaki"
+keyword_mark_desc = "Nakłada osłabienie na potwora. Osłabienie może być kumulowane poprzez nakładanie znaków na oznaczonego potwora."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Znak Arkanów"
+keyword_arcane_mark_desc = "Po zabiciu zyskaj 1 manę za każde 5 znaków. Tylko 1 potwór może być oznaczony naraz."
+
+keyword_wounding_mark_title = "Znak Zranienia"
+keyword_wounding_mark_desc = "Wszystkie ataki na oznaczonego potwora zadają +1 obrażenia. Tylko 1 potwór może być oznaczony naraz."
+
+keyword_bleeding_mark_title = "Znak Krwawienia"
+keyword_bleeding_mark_desc = "Zadaj X obrażeń na końcu swojej tury. Gdzie X to liczba znaków. Traci 1 znak przy każdym użyciu. Tylko 1 potwór może być oznaczony naraz."
+
+keyword_executioners_mark_title = "Znak Kata"
+keyword_executioners_mark_desc = "Szansa na zabicie wroga za każdym razem, gdy otrzymuje obrażenia z tym znakiem. Szansa rośnie wraz z dodatkowymi znakami. Tylko 1 potwór może być oznaczony naraz."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Stempel Gumowy"
+stamp_desc =  "Kiedy oznaczony wróg ginie. Stwórz stempel z tą samą liczbą. Dodaj 1 stempel."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Znak Zranienia"
+mark_desc = "Wszystkie ataki na oznaczonego potwora zadają +1 obrażenia. Tylko 1 potwór może być oznaczony naraz."
+
+##### INFLUENCES #####
+arcane_mark_name = "Znak Arkanów"
+arcane_mark_desc = "Po zabiciu zyskaj 1 manę za każde 5 znaków. Tylko 1 potwór może być oznaczony naraz."
+
+arcane_stamp_name = "Pieczęć Arkaniczna"
+arcane_stamp_desc = "Dodaje tę wartość do następnego Znamienia Arkanicznego umieszczonego przez tego gracza. Na końcu tury gracza traci 1 pieczęć. Gracz może posiadać tylko 1 pieczęć naraz."
+
+bleeding_mark_name = "Znamie Krwawienia"
+bleeding_mark_desc = "Zadaje X obrażeń na końcu twojej tury. X to liczba znamion. Przy każdym użyciu traci 1 znamię. Tylko jeden potwór może być oznaczony jednocześnie."
+
+bleeding_stamp_name = "Pieczęć Krwawienia"
+bleeding_stamp_desc = "Dodaje tę wartość do następnego Znamienia Krwawienia umieszczonego przez tego gracza. Na końcu tury gracza traci 1 pieczęć. Gracz może posiadać tylko 1 pieczęć naraz."
+
+executioners_mark_name = "Znak Kata"
+executioners_mark_desc = "Szansa na zabicie wroga za każdym razem, gdy otrzymuje obrażenia z tym znakiem. Szansa rośnie wraz z dodatkowymi znakami. Tylko 1 potwór może być oznaczony naraz."
+
+executioners_stamp_name = "Stempel Kata"
+executioners_stamp_desc = "Dodaje tę wartość do następnego Znaku Kata nałożonego przez tego gracza. Tracisz 1 stempel na końcu swojej tury. Gracz może posiadać tylko 1 stempel naraz."
+
+wounding_mark_name = "Znak Zranienia"
+wounding_mark_desc = "Wszystkie ataki na oznaczonego potwora zadają +1 obrażenia. Tylko 1 potwór może być oznaczony naraz."
+
+wounding_stamp_name = "Stempel Zranienia"
+wounding_stamp_desc = "Dodaje tę wartość do następnego Znaku Zranienia nałożonego przez tego gracza. Tracisz 1 stempel na końcu swojej tury. Gracz może posiadać tylko 1 stempel naraz."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Zestaw Fałszerza"
+car_023_rog_desc  = "Na początku swojej tury dodaj 2 \^debf56znaki\^^ do potwora z \^debf56znakiem zranienia\^^ lub nałóż 2 \^debf56znaki zranienia\^^ na losowego. \^debf56Wyczerp\^^."
+
+car_040_rog_title = "Śmiertelna Ruletka"
+car_040_rog_desc  = "Na końcu tury, jeśli żaden potwór nie ma \^debf56znaku zranienia\^^, dodaj 2 \^debf56znaki zranienia\^^ do losowego potwora. \^debf56Wyczerp\^^."
+
+car_053_rog_title = "Oznaczona Talia" 
+car_053_rog_desc  = "Podwój stos \^debf56znaków\^^ lub dodaj \7 \^debf56znaków zranienia\^^ jeśli żaden nie istnieje."
+
+car_056_rog_title = "Balon z Farbą" 
+car_056_rog_desc  = "Dodaj \7 \^debf56znaków\^^. Zamiast tego nałóż \8 \^debf56znaków zranienia\^^, jeśli inny potwór był już \^debf56oznaczony\^^."
+
+car_054_rog_title = "Obciążona Kość"
+car_054_rog_desc  = "Dodaj \5 \^debf56znaków zranienia\^^ do losowego potwora."
+
+car_027_rog_title = "Znak Śmierci"
+car_027_rog_desc  = "Dodaj \5 \^debf56znaków\^^. Nałóż \^debf56znak zranienia\^^ jeśli nie ma żadnych \^debf56znaków\^^."
+
+car_102_war_title = "Wyizoluj"
+car_102_war_desc  = "Nałóż \^debf56znak kata\^^ na losowego potwora w bliskim zasięgu."
+
+car_103_war_title = "Stuknięcie"
+car_103_war_desc  = "Nałóż \^debf56znak kata\^^. Jeśli potwór jest w bliskim zasięgu, dodaj \5 więcej \^debf56znaków\^^."
+
+car_054_war_title = "Zagłada"
+car_054_war_desc  = "Nałóż \^debf56znak kata\^^. Jeśli jakikolwiek potwór był już \^debf56oznaczony\^^, zadaj mu \1 obrażenie."
+
+car_109_tkr_title = "Pułapka z Drutem"
+car_109_tkr_desc = "\sJ\^debf56Pułapka\^^. Na początku swojej tury, jeśli żaden potwór nie ma \^debf56znaku krwawienia\^^, dodaj \1 \^debf56znak krwawienia\^^ do losowego potwora w tej sekcji."
+
+car_112_tkr_title = "Pułapka z Farbą"
+car_112_tkr_desc = "\sJ\^debf56Pułapka\^^. Na początku swojej tury, jeśli żaden potwór nie ma \^debf56znaku krwawienia\^^, dodaj \1 \^debf56znak krwawienia\^^ do losowego potwora w tej sekcji. Użyj \7 \sBŚrub, aby go \^debf56ogłuszyć\^^."
+
+car_114_tkr_title = "Klasyczna Pułapka"
+car_114_tkr_desc = "\sJ\^debf56Pułapka\^^. Na początku swojej tury, jeśli żaden potwór nie ma \^debf56znaku krwawienia\^^, dodaj \1 \^debf56znak krwawienia\^^ do losowego potwora w tej sekcji. Gdy jakikolwiek potwór wejdzie do tej sekcji, użyj \7 \sBŚrub, aby go \^debf56ogłuszyć\^^ i zadać mu \1 obrażenie."
+
+car_105_mag_title = "Marker Magii"
+car_105_mag_desc  = "Dodaj \5 \^debf56znaków\^^ do już \^debf56oznaczonego\^^ potwora lub nałóż \5 \^debf56znaków arkanów\^^ na losowego, jeśli żaden nie jest \^debf56oznaczony\^^."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Oznacz\^^ potwora z najwyższą Siłą. Nałóż \^debf56znak arkanów\^^ jeśli żaden potwór nie jest \^debf56oznaczony\^^."
+
+car_063_mag_title = "Znak Zagłady"
+car_063_mag_desc = "Dodaj 5 \^debf56znaków\^^. Nałóż \^debf56znak arkanów\^^ jeśli żaden potwór nie jest \^debf56oznaczony\^^."
