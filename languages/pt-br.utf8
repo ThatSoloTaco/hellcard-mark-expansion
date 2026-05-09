@@ -1,0 +1,95 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Marcas"
+keyword_mark_desc = "Aplica um debuff em um monstro. O debuff pode ser acumulado jogando marcas em um monstro já marcado."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Marca Arcana"
+keyword_arcane_mark_desc = "Quando morto, ganha 1 de mana para cada 5 marcas. Apenas 1 monstro pode ser marcado por vez."
+
+keyword_wounding_mark_title = "Marca Ferinte"
+keyword_wounding_mark_desc = "Todos os ataques no monstro marcado causam +1 de dano. Apenas 1 monstro pode ser marcado por vez."
+
+keyword_bleeding_mark_title = "Marca Sangrante"
+keyword_bleeding_mark_desc = "Causa X de dano no final do seu turno. Onde X é o número de marcas. Perde 1 marca a cada uso. Apenas 1 monstro pode ser marcado por vez."
+
+keyword_executioners_mark_title = "Marcas do Carrasco"
+keyword_executioners_mark_desc = "Chance de matar o inimigo sempre que ele sofrer dano com esta marca. A chance aumenta com marcas adicionais. Apenas 1 monstro pode ser marcado por vez."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Carimbo de Borracha"
+stamp_desc = "Quando um inimigo marcado morre, cria um carimbo da mesma contagem. Adiciona 1 carimbo."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Marca Ferinte"
+mark_desc = "Todos os ataques no monstro marcado causam +1 de dano. Apenas 1 monstro pode ser marcado por vez."
+
+##### INFLUENCES #####
+arcane_mark_name = "Marca Arcana"
+arcane_mark_desc = "Quando morto, ganha 1 de mana para cada 5 marcas. Apenas 1 monstro pode ser marcado por vez."
+
+arcane_stamp_name = "Selo Arcano"
+arcane_stamp_desc = "Adiciona este valor à próxima Marca Arcana colocada por este jogador. Perca 1 selo no final do turno do jogador. O jogador só pode manter 1 selo por vez."
+
+bleeding_mark_name = "Marca Sangrenta"
+bleeding_mark_desc = "Causa X de dano no final do seu turno. Onde X é o número de marcas. Perde 1 marca a cada uso. Apenas 1 monstro pode estar marcado por vez."
+
+bleeding_stamp_name = "Selo Sangrento"
+bleeding_stamp_desc = "Adiciona este valor à próxima Marca Sangrenta colocada por este jogador. Perca 1 selo no final do turno do jogador. O jogador só pode manter 1 selo por vez."
+
+executioners_mark_name = "Marca do Carrasco"
+executioners_mark_desc = "Chance de matar o inimigo sempre que ele sofrer dano com esta marca. A chance aumenta com marcas adicionais. Apenas 1 monstro pode ser marcado por vez."
+
+executioners_stamp_name = "Carimbo do Carrasco"
+executioners_stamp_desc = "Adiciona este valor à próxima Marca do Carrasco colocada por este jogador. Perde 1 carimbo no final do turno do jogador. O jogador só pode segurar 1 carimbo por vez."
+
+wounding_mark_name = "Marca Ferinte"
+wounding_mark_desc = "Todos os ataques no monstro marcado causam +1 de dano. Apenas 1 monstro pode ser marcado por vez."
+
+wounding_stamp_name = "Carimbo Ferinte"
+wounding_stamp_desc = "Adiciona este valor à próxima Marca Ferinte colocada por este jogador. Perde 1 carimbo no final do turno do jogador. O jogador só pode segurar 1 carimbo por vez."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Kit de Falsificação"
+car_023_rog_desc  = "No início do seu turno, adicione 2 \^debf56marks\^^ a um monstro com \^debf56wounding marks\^^ ou aplique 2 \^debf56wounding mark\^^ a um aleatório. \^debf56Exausto\^^."
+
+car_040_rog_title = "Roleta Mortal"
+car_040_rog_desc  = "No final do turno, se não houver monstro com \^debf56wounding marks\^^, adicione 2 \^debf56wounding mark\^^ a um monstro aleatório. \^debf56Exausto\^^."
+
+car_053_rog_title = "Baralho Marcado" 
+car_053_rog_desc  = "Dobre a pilha de \^debf56mark\^^ ou adicione \7 \^debf56wounding mark\^^ se não houver nenhuma."
+
+car_056_rog_title = "Balão de Tinta" 
+car_056_rog_desc  = "Adicione \7 \^debf56mark\^^. Aplique \8 \^debf56wounding mark\^^ em vez disso se outro monstro já estava \^debf56marked\^^."
+
+car_054_rog_title = "Dado Viciado"
+car_054_rog_desc  = "Adicione \5 \^debf56wounding mark\^^ a um monstro aleatório."
+
+car_027_rog_title = "Marca da Morte"
+car_027_rog_desc  = "Adicione \5 \^debf56mark\^^. Aplique \^debf56wounding mark\^^ se não houver \^debf56marks\^^."
+
+car_102_war_title = "Isolar"
+car_102_war_desc  = "Aplique \^debf56executioner's mark\^^ a um monstro aleatório em alcance próximo."
+
+car_103_war_title = "Toque"
+car_103_war_desc  = "Aplique \^debf56executioner's mark\^^. Se o monstro estiver em alcance próximo, adicione mais \5 \^debf56mark\^^."
+
+car_054_war_title = "Destino"
+car_054_war_desc  = "Aplique \^debf56executioner's mark\^^. Se algum monstro já estava \^debf56marked\^^, cause \1 de dano a ele."
+
+car_109_tkr_title = "Armadilha de Fio"
+car_109_tkr_desc = "\sJ\^debf56Trap\^^. No início do seu turno, se nenhum monstro tiver uma \^debf56bleeding mark\^^, adicione \1 \^debf56bleeding marks\^^ a um monstro aleatório nesta seção."
+
+car_112_tkr_title = "Armadilha de Tinta"
+car_112_tkr_desc = "\sJ\^debf56Trap\^^. No início do seu turno, se nenhum monstro tiver \^debf56bleeding mark\^^, adicione \1 \^debf56bleeding marks\^^ a um monstro aleatório nesta seção. Use \7 \sBScrew(s) para \^debf56atordoar\^^."
+
+car_114_tkr_title = "Armadilha Clássica"
+car_114_tkr_desc = "\sJ\^debf56Trap\^^. No início do seu turno, se nenhum monstro tiver \^debf56bleeding mark\^^, adicione \1 \^debf56bleeding marks\^^ a um monstro aleatório nesta seção. Quando qualquer monstro entrar nesta seção, use \7 \sBScrew(s) para \^debf56atordoar\^^ e causar \1 de dano a ele."
+
+car_105_mag_title = "Marcador Mágico"
+car_105_mag_desc  = "Adicione \5 \^debf56mark\^^ a um monstro já \^debf56marked\^^ ou aplique \5 \^debf56arcane mark\^^ a um aleatório se nenhum estiver \^debf56marked\^^."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Mark\^^ um monstro com a Força mais alta. Aplique \^debf56arcane mark\^^ se nenhum monstro estiver \^debf56marked\^^."
+
+car_063_mag_title = "Marca da Perdição"
+car_063_mag_desc = "Adicione 5 \^debf56mark\^^. Aplique \^debf56arcane mark\^^ se nenhum monstro estiver \^debf56marked\^^."

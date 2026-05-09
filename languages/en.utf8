@@ -1,0 +1,104 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Marks"
+keyword_mark_desc = "Applies a debuff on a monster. Debuff can be stacked by playing marks on a marked monster."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Arcane Mark"
+keyword_arcane_mark_desc = "When killed gain 1 mana for every 5 marks. Only 1 monster can be marked at a time."
+
+keyword_wounding_mark_title = "Wounding Mark"
+keyword_wounding_mark_desc = "All attacks on the marked monster deal +1 damage. Only 1 monster can be marked at a time."
+
+keyword_bleeding_mark_title = "Bleeding Mark"
+keyword_bleeding_mark_desc = "Deal X damage at the end of your turn. Where X is the number of marks. Loses 1 mark each use. Only 1 monster can be marked at a time."
+
+keyword_executioners_mark_title = "Executioner's Marks"
+keyword_executioners_mark_desc = "Chance to kill marked monster anytime it takes damage with this mark. Chance increases with additional marks. Only 1 monster can be marked at a time."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Rubber Stamp"
+stamp_desc =  "When a marked monster dies. Create a stamp of the same count. Add 1 stamp."
+
+stamp_inf_name = "Rubber Stamp"
+stamp_desc = "When a marked monster dies. Create a stamp of the same count. Add 1 stamp."
+
+stamp_collection_name = "Stamp Collection"
+stamp_collection_desc = "Can have multiple stamps at the same time. They degrade per every additional stamp at the end of the player turn."
+
+holographic_name = "Holographic"
+holographic_desc = "Monsters can have multiple marks on them. They degrade per every additional mark at the end of player turn."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Wounding Mark"
+mark_desc = "All attacks on the marked monster deal +1 damage. Only 1 monster can be marked at a time."
+
+##### INFLUENCES #####
+arcane_mark_name = "Arcane Mark"
+arcane_mark_desc = "When killed gain 1 mana for every 5 marks. Only 1 monster can be marked at a time."
+
+arcane_stamp_name = "Arcane Stamp"
+arcane_stamp_desc = "Adds this amount to the next Arcane Mark placed by this player. Lose 1 stamp at the end of the player's turn. Player can only hold 1 stamp at a time."
+
+bleeding_mark_name = "Bleeding Mark"
+bleeding_mark_desc = "Deal X damage at the end of your turn. Where X is the number of marks. Loses 1 mark each use. Only 1 monster can be marked at a time."
+
+bleeding_stamp_name = "Bleeding Stamp"
+bleeding_stamp_desc = "Adds this amount to the next Bleeding Mark placed by this player. Lose 1 stamp at the end of the player's turn. Player can only hold 1 stamp at a time."
+
+executioners_mark_name = "Executioner's Mark"
+executioners_mark_desc = "Chance to kill marked monster anytime it takes damage with this mark. Chance increases with additional marks. Only 1 monster can be marked at a time."
+
+executioners_stamp_name = "Executioner's Stamp"
+executioners_stamp_desc = "Adds this amount to the next Executioner Mark placed by this player. Lose 1 stamp at the end of the player's turn. Player can only hold 1 stamp at a time."
+
+wounding_mark_name = "Wounding Mark"
+wounding_mark_desc = "All attacks on the marked monster deal +1 damage. Only 1 monster can be marked at a time."
+
+wounding_stamp_name = "Wounding Stamp"
+wounding_stamp_desc = "Adds this amount to the next Wounding Mark placed by this player. Lose 1 stamp at the end of the player's turn. Player can only hold 1 stamp at a time."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Forgery Kit"
+car_023_rog_desc  = "At the start of your turn, add 2 \^debf56marks\^^ to a monster with \^debf56wounding marks\^^ or apply 2 \^debf56wounding mark\^^ to a random one. \^debf56Exhaust\^^."
+
+car_040_rog_title = "Deadly Roulette"
+car_040_rog_desc  = "At the end of the turn, if there is no monster with \^debf56wounding marks\^^, add 2 \^debf56wounding mark\^^ to a random monster. \^debf56Exhaust\^^."
+
+car_053_rog_title = "Marked Deck" 
+car_053_rog_desc  = "Double \^debf56mark\^^ stack or add \7 \^debf56wounding mark\^^ if there isn't any."
+
+car_056_rog_title = "Paint Balloon" 
+car_056_rog_desc  = "Add \7 \^debf56mark\^^. Apply \8 \^debf56wounding mark\^^ instead if a different monster was already \^debf56marked\^^."
+
+car_054_rog_title = "Loaded Die"
+car_054_rog_desc  = "Add \5 \^debf56wounding mark\^^ to random monster."
+
+car_027_rog_title = "Death Mark"
+car_027_rog_desc  = "Add \5 \^debf56mark\^^. Apply \^debf56wounding mark\^^ if there's no \^debf56marks\^^."
+
+car_102_war_title = "Single Out"
+car_102_war_desc  = "Apply \^debf56executioner's mark\^^ to a random monster in the near range."
+
+car_103_war_title = "Tap"
+car_103_war_desc  = "Apply \^debf56executioner's mark\^^. If the monster is in near range, add \5 more \^debf56mark\^^."
+
+car_054_war_title = "Doom"
+car_054_war_desc  = "Apply \^debf56executioner's mark\^^. If any monster was already \^debf56marked\^^, deal them \1 damage."
+
+car_109_tkr_title = "Tripwire Trap"
+car_109_tkr_desc = "\sJ\^debf56Trap\^^. At the beginning of your turn, if no monster has a \^debf56bleeding mark\^^ add \1 \^debf56bleeding marks\^^ to a random monster in this section."
+
+car_112_tkr_title = "Paint Trap"
+car_112_tkr_desc = "\sJ\^debf56Trap\^^. At the beginning of your turn, if no monster has \^debf56bleeding mark\^^ add \1 \^debf56bleeding marks\^^ to a random monster in this section. Use \7 \sBScrew(s) to \^debf56stun\^^ it."
+
+car_114_tkr_title = "Classic Trap"
+car_114_tkr_desc = "\sJ\^debf56Trap\^^. At the beginning of your turn, if no monster has \^debf56bleeding mark\^^ add \1 \^debf56bleeding marks\^^ to a random monster in this section. When any monster enters this section, use \7 \sBScrew(s) to \^debf56stun\^^ and deal \1 damage to it."
+
+car_105_mag_title = "Magic Marker"
+car_105_mag_desc  = "Add \5 \^debf56mark\^^ to an already \^debf56marked\^^ monster or apply \5 \^debf56arcane mark\^^ to a random one if none is \^debf56marked\^^."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Mark\^^ a monster with the highest Strength. Apply \^debf56arcane mark\^^ if no monster is \^debf56marked\^^."
+
+car_063_mag_title = "Brand of Doom"
+car_063_mag_desc = "Add 5 \^debf56mark\^^. Apply \^debf56arcane mark\^^ if no monster is \^debf56marked\^^."

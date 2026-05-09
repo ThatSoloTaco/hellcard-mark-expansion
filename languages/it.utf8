@@ -1,0 +1,96 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Marchi"
+keyword_mark_desc = "Applica un malus a un mostro. Il malus può accumularsi giocando marchi su un mostro già marchiato."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Marchio Arcano"
+keyword_arcane_mark_desc = "Quando ucciso ottieni 1 mana per ogni 5 marchi. Solo 1 mostro può essere marchiato alla volta."
+
+keyword_wounding_mark_title = "Marchio Ferente"
+keyword_wounding_mark_desc = "Tutti gli attacchi sul mostro marchiato infliggono +1 danno. Solo 1 mostro può essere marchiato alla volta."
+
+keyword_bleeding_mark_title = "Marchio Sanguinante"
+keyword_bleeding_mark_desc = "Infliggi X danni alla fine del tuo turno. Dove X è il numero di marchi. Perde 1 marchio a ogni utilizzo. Solo 1 mostro può essere marchiato alla volta."
+
+keyword_executioners_mark_title = "Marchio del Boia"
+keyword_executioners_mark_desc = "Probabilità di uccidere il nemico ogni volta che subisce danno con questo marchio. La probabilità aumenta con marchi aggiuntivi. Solo 1 mostro può essere marchiato alla volta."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Timbro di Gomma"
+stamp_desc = "Quando un nemico marchiato muore, crea un timbro con lo stesso conteggio. Aggiungi 1 timbro."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Marchio Ferente"
+mark_desc = "Tutti gli attacchi sul mostro marchiato infliggono +1 danno. Solo 1 mostro può essere marchiato alla volta."
+
+##### INFLUENCES #####
+arcane_mark_name = "Marchio Arcano"
+arcane_mark_desc = "Quando ucciso ottieni 1 mana per ogni 5 marchi. Solo 1 mostro può essere marchiato alla volta."
+
+arcane_stamp_name = "Timbro Arcano"
+arcane_stamp_desc = "Aggiunge questo valore alla prossima Marca Arcana applicata da questo giocatore. Perdi 1 timbro alla fine del turno del giocatore. Il giocatore può possedere solo 1 timbro alla volta."
+
+bleeding_mark_name = "Marca Sanguinante"
+bleeding_mark_desc = "Infligge X danni alla fine del tuo turno, dove X è il numero di marche. Perde 1 marca a ogni utilizzo. Solo 1 mostro può essere marchiato alla volta."
+
+bleeding_stamp_name = "Timbro Sanguinante"
+bleeding_stamp_desc = "Aggiunge questo valore alla prossima Marca Sanguinante applicata da questo giocatore. Perdi 1 timbro alla fine del turno del giocatore. Il giocatore può possedere solo 1 timbro alla volta."
+
+
+executioners_mark_name = "Marchio del Boia"
+executioners_mark_desc = "Probabilità di uccidere il nemico ogni volta che subisce danno con questo marchio. La probabilità aumenta con marchi aggiuntivi. Solo 1 mostro può essere marchiato alla volta."
+
+executioners_stamp_name = "Timbro del Boia"
+executioners_stamp_desc = "Aggiunge questa quantità al prossimo Marchio del Boia piazzato da questo giocatore. Perde 1 timbro alla fine del turno del giocatore. Il giocatore può avere solo 1 timbro alla volta."
+
+wounding_mark_name = "Marchio Ferente"
+wounding_mark_desc = "Tutti gli attacchi sul mostro marchiato infliggono +1 danno. Solo 1 mostro può essere marchiato alla volta."
+
+wounding_stamp_name = "Timbro Ferente"
+wounding_stamp_desc = "Aggiunge questa quantità al prossimo Marchio Ferente piazzato da questo giocatore. Perde 1 timbro alla fine del turno del giocatore. Il giocatore può avere solo 1 timbro alla volta."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Kit da Falsario"
+car_023_rog_desc  = "All'inizio del tuo turno, aggiungi 2 \^debf56marks\^^ a un mostro con \^debf56marchi ferenti\^^ o applica 2 \^debf56marchio ferente\^^ a uno casuale. \^debf56Esausto\^^."
+
+car_040_rog_title = "Roulette Mortale"
+car_040_rog_desc  = "Alla fine del turno, se non ci sono mostri con \^debf56marchi ferenti\^^, aggiungi 2 \^debf56marchio ferente\^^ a un mostro casuale. \^debf56Esausto\^^."
+
+car_053_rog_title = "Mazzo Marchiato" 
+car_053_rog_desc  = "Raddoppia la pila di \^debf56mark\^^ o aggiungi \7 \^debf56marchio ferente\^^ se non ce n’è nessuno."
+
+car_056_rog_title = "Palloncino di Vernice" 
+car_056_rog_desc  = "Aggiungi \7 \^debf56mark\^^. Applica \8 \^debf56marchio ferente\^^ invece se un altro mostro era già \^debf56marchiato\^^."
+
+car_054_rog_title = "Dado Truccato"
+car_054_rog_desc  = "Aggiungi \5 \^debf56marchio ferente\^^ a un mostro casuale."
+
+car_027_rog_title = "Marchio di Morte"
+car_027_rog_desc  = "Aggiungi \5 \^debf56mark\^^. Applica \^debf56marchio ferente\^^ se non ci sono \^debf56marks\^^."
+
+car_102_war_title = "Isola"
+car_102_war_desc  = "Applica \^debf56marchio del boia\^^ a un mostro casuale a corto raggio."
+
+car_103_war_title = "Tocco"
+car_103_war_desc  = "Applica \^debf56marchio del boia\^^. Se il mostro è a corto raggio, aggiungi \5 \^debf56mark\^^ in più."
+
+car_054_war_title = "Rovina"
+car_054_war_desc  = "Applica \^debf56marchio del boia\^^. Se un mostro era già \^debf56marchiato\^^, infliggigli \1 danno."
+
+car_109_tkr_title = "Trappola Filo a Strappo"
+car_109_tkr_desc = "\sJ\^debf56Trappola\^^. All'inizio del tuo turno, se nessun mostro ha un \^debf56marchio sanguinante\^^ aggiungi \1 \^debf56marchi sanguinanti\^^ a un mostro casuale in questa sezione."
+
+car_112_tkr_title = "Trappola di Vernice"
+car_112_tkr_desc = "\sJ\^debf56Trappola\^^. All'inizio del tuo turno, se nessun mostro ha un \^debf56marchio sanguinante\^^ aggiungi \1 \^debf56marchi sanguinanti\^^ a un mostro casuale in questa sezione. Usa \7 \sBVite per \^debf56stordirlo\^^."
+
+car_114_tkr_title = "Trappola Classica"
+car_114_tkr_desc = "\sJ\^debf56Trappola\^^. All'inizio del tuo turno, se nessun mostro ha un \^debf56marchio sanguinante\^^ aggiungi \1 \^debf56marchi sanguinanti\^^ a un mostro casuale in questa sezione. Quando un mostro entra in questa sezione, usa \7 \sBVite per \^debf56stordirlo\^^ e infliggergli \1 danno."
+
+car_105_mag_title = "Pennarello Magico"
+car_105_mag_desc  = "Aggiungi \5 \^debf56mark\^^ a un mostro già \^debf56marchiato\^^ o applica \5 \^debf56marchio arcano\^^ a uno casuale se nessuno è \^debf56marchiato\^^."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Marca\^^ un mostro con la Forza più alta. Applica \^debf56marchio arcano\^^ se nessun mostro è \^debf56marchiato\^^."
+
+car_063_mag_title = "Marchio della Rovina"
+car_063_mag_desc = "Aggiungi 5 \^debf56mark\^^. Applica \^debf56marchio arcano\^^ se nessun mostro è \^debf56marchiato\^^."

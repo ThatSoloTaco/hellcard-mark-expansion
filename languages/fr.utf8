@@ -1,0 +1,96 @@
+##### KEYWORD MODIFIED #####
+keyword_mark_title = "Marques"
+keyword_mark_desc = "Applique un affaiblissement à un monstre. L'affaiblissement peut être cumulé en jouant des marques sur un monstre déjà marqué."
+
+##### KEYWORD #####
+keyword_arcane_mark_title = "Marque Arcanique"
+keyword_arcane_mark_desc = "Lorsqu'il est tué, gagnez 1 mana pour chaque 5 marques. Un seul monstre peut être marqué à la fois."
+
+keyword_wounding_mark_title = "Marque Blessante"
+keyword_wounding_mark_desc = "Toutes les attaques contre le monstre marqué infligent +1 dégât. Un seul monstre peut être marqué à la fois."
+
+keyword_bleeding_mark_title = "Marque Saignante"
+keyword_bleeding_mark_desc = "Inflige X dégâts à la fin de votre tour, où X est le nombre de marques. Perd 1 marque à chaque utilisation. Un seul monstre peut être marqué à la fois."
+
+keyword_executioners_mark_title = "Marque du Bourreau"
+keyword_executioners_mark_desc = "Chance de tuer l’ennemi à chaque fois qu’il subit des dégâts avec cette marque. La chance augmente avec des marques supplémentaires. Un seul monstre peut être marqué à la fois."
+
+##### ARTIFACTS MODIFIED#####
+stamp_name = "Tampon en Caoutchouc"
+stamp_desc =  "Lorsqu’un ennemi marqué meurt, créez un tampon du même nombre. Ajoutez 1 tampon."
+
+##### INFLUENCES MODIFIED #####
+mark_name = "Marque Blessante"
+mark_desc = "Toutes les attaques contre le monstre marqué infligent +1 dégât. Un seul monstre peut être marqué à la fois."
+
+##### INFLUENCES #####
+arcane_mark_name = "Marque Arcanique"
+arcane_mark_desc = "Lorsqu'il est tué, gagnez 1 mana pour chaque 5 marques. Un seul monstre peut être marqué à la fois."
+
+arcane_stamp_name = "Sceau Arcanique"
+arcane_stamp_desc = "Ajoute ce montant à la prochaine Marque Arcanique posée par ce joueur. Perd 1 sceau à la fin du tour du joueur. Le joueur ne peut posséder qu’un seul sceau à la fois."
+
+bleeding_mark_name = "Marque Saignante"
+bleeding_mark_desc = "Inflige X dégâts à la fin de ton tour, où X est le nombre de marques. Perd 1 marque à chaque utilisation. Un seul monstre peut être marqué à la fois."
+
+bleeding_stamp_name = "Sceau Saignant"
+bleeding_stamp_desc = "Ajoute ce montant à la prochaine Marque Saignante posée par ce joueur. Perd 1 sceau à la fin du tour du joueur. Le joueur ne peut posséder qu’un seul sceau à la fois."
+
+
+executioners_mark_name = "Marque du Bourreau"
+executioners_mark_desc = "Chance de tuer l’ennemi à chaque fois qu’il subit des dégâts avec cette marque. La chance augmente avec des marques supplémentaires. Un seul monstre peut être marqué à la fois."
+
+executioners_stamp_name = "Tampon du Bourreau"
+executioners_stamp_desc = "Ajoute cette valeur à la prochaine Marque du Bourreau posée par ce joueur. Perd 1 tampon à la fin du tour du joueur. Le joueur ne peut détenir qu’un seul tampon à la fois."
+
+wounding_mark_name = "Marque Blessante"
+wounding_mark_desc = "Toutes les attaques contre le monstre marqué infligent +1 dégât. Un seul monstre peut être marqué à la fois."
+
+wounding_stamp_name = "Tampon Blessant"
+wounding_stamp_desc = "Ajoute cette valeur à la prochaine Marque Blessante posée par ce joueur. Perd 1 tampon à la fin du tour du joueur. Le joueur ne peut détenir qu’un seul tampon à la fois."
+
+###### MODIFIED CARDS #####
+car_023_rog_title = "Kit de Contrefaçon"
+car_023_rog_desc  = "Au début de votre tour, ajoutez 2 \^debf56marques\^^ à un monstre avec des \^debf56marques blessantes\^^ ou appliquez 2 \^debf56marques blessantes\^^ à un monstre aléatoire. \^debf56Épuisement\^^."
+
+car_040_rog_title = "Roulette Mortelle"
+car_040_rog_desc  = "À la fin du tour, s’il n’y a aucun monstre avec des \^debf56marques blessantes\^^, ajoutez 2 \^debf56marques blessantes\^^ à un monstre aléatoire. \^debf56Épuisement\^^."
+
+car_053_rog_title = "Jeu de Cartes Marqué" 
+car_053_rog_desc  = "Doublez la pile de \^debf56marques\^^ ou ajoutez \7 \^debf56marques blessantes\^^ s’il n’y en a aucune."
+
+car_056_rog_title = "Ballon de Peinture" 
+car_056_rog_desc  = "Ajoutez \7 \^debf56marques\^^. Appliquez \8 \^debf56marques blessantes\^^ à la place si un autre monstre est déjà \^debf56marqué\^^."
+
+car_054_rog_title = "Dé Pipé"
+car_054_rog_desc  = "Ajoutez \5 \^debf56marques blessantes\^^ à un monstre aléatoire."
+
+car_027_rog_title = "Marque de Mort"
+car_027_rog_desc  = "Ajoutez \5 \^debf56marques\^^. Appliquez une \^debf56marque blessante\^^ s’il n’y a pas de \^debf56marques\^^."
+
+car_102_war_title = "Isoler"
+car_102_war_desc  = "Appliquez une \^debf56marque du bourreau\^^ à un monstre aléatoire à courte portée."
+
+car_103_war_title = "Frapper"
+car_103_war_desc  = "Appliquez une \^debf56marque du bourreau\^^. Si le monstre est à courte portée, ajoutez \5 \^debf56marques\^^ supplémentaires."
+
+car_054_war_title = "Fatalité"
+car_054_war_desc  = "Appliquez une \^debf56marque du bourreau\^^. Si un monstre est déjà \^debf56marqué\^^, infligez-lui \1 dégât."
+
+car_109_tkr_title = "Piège à Fil"
+car_109_tkr_desc = "\sJ\^debf56Piège\^^. Au début de votre tour, si aucun monstre n’a de \^debf56marque saignante\^^, ajoutez \1 \^debf56marque saignante\^^ à un monstre aléatoire dans cette section."
+
+car_112_tkr_title = "Piège de Peinture"
+car_112_tkr_desc = "\sJ\^debf56Piège\^^. Au début de votre tour, si aucun monstre n’a de \^debf56marque saignante\^^, ajoutez \1 \^debf56marque saignante\^^ à un monstre aléatoire dans cette section. Utilisez \7 \sBVis(s) pour le \^debf56stunner\^^."
+
+car_114_tkr_title = "Piège Classique"
+car_114_tkr_desc = "\sJ\^debf56Piège\^^. Au début de votre tour, si aucun monstre n’a de \^debf56marque saignante\^^, ajoutez \1 \^debf56marque saignante\^^ à un monstre aléatoire dans cette section. Quand un monstre entre dans cette section, utilisez \7 \sBVis(s) pour le \^debf56stunner\^^ et lui infliger \1 dégât."
+
+car_105_mag_title = "Marqueur Magique"
+car_105_mag_desc  = "Ajoutez \5 \^debf56marques\^^ à un monstre déjà \^debf56marqué\^^ ou appliquez \5 \^debf56marques arcaniques\^^ à un monstre aléatoire si aucun n’est \^debf56marqué\^^."
+
+car_065_mag_title = "Kugi"
+car_065_mag_desc = "\^debf56Marquez\^^ le monstre avec la Force la plus élevée. Appliquez une \^debf56marque arcanique\^^ si aucun monstre n’est \^debf56marqué\^^."
+
+car_063_mag_title = "Marque du Destin"
+car_063_mag_desc = "Ajoutez 5 \^debf56marques\^^. Appliquez une \^debf56marque arcanique\^^ si aucun monstre n’est \^debf56marqué\^^."
